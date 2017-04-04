@@ -13,26 +13,26 @@ Several points should be noted:
 |Key	| Java class | Description  |
 |-------|------------|--------------|
 |adjust|java.lang.Boolean|
-|arima|ec.tstoolkit.s|arima.S|arimaModel|
-|arima.bd|java.lang.Integer|
-|arima.bp|java.lang.Integer|
-|arima.bphi(*)|ec.tstoolkit.Parameter|
-|arima.bq|java.lang.Integer|
-|arima.bth(*)|ec.tstoolkit.Parameter|
-|arima.covar|ec.tstoolkit.maths.matrices.Matrix|
-|arima.d|java.lang.Integer|
-|arima.mean|java.lang.Boolean|
-|arima.p|java.lang.Integer|
-|arima.phi(*)|ec.tstoolkit.Parameter|
-|arima.q|java.lang.Integer|
-|arima.th(*)|ec.tstoolkit.Parameter|
-|bcasts(?)|ec.tstoolkit.timeseries.simplets.TsData|
-|benchmarking.original|ec.tstoolkit.timeseries.simplets.TsData|
-|benchmarking.result|ec.tstoolkit.timeseries.simplets.TsData|
-|benchmarking.target|ec.tstoolkit.timeseries.simplets.TsData|
-|cal|ec.tstoolkit.timeseries.simplets.TsData|
-|cal_f|ec.tstoolkit.timeseries.simplets.TsData|
-decomposition.i_cmp|ec.tstoolkit.timeseries.simplets.TsData|
+|arima|ec.tstoolkit.sarima.SarimaModel|Arima model (Box-Jenkins)
+|arima.bd|java.lang.Integer|seasonal differencing order
+|arima.bp|java.lang.Integer|seasonal auto-regressive order
+|arima.bphi(*)|ec.tstoolkit.Parameter|seasonal auto-regressive parameters
+|arima.bq|java.lang.Integer|seasonal moving average order
+|arima.bth(*)|ec.tstoolkit.Parameter|seasonal moving average parameter
+|arima.covar|ec.tstoolkit.maths.matrices.Matrix|covariance of the ARIMA parameters
+|arima.d|java.lang.Integer|regular differencing order
+|arima.mean|java.lang.Boolean|mean correction
+|arima.p|java.lang.Integer|regular auto-regressive order
+|arima.phi(*)|ec.tstoolkit.Parameter|regular auto-regressive parameters
+|arima.q|java.lang.Integer|regular moving average order
+|arima.th(*)|ec.tstoolkit.Parameter|regular moving average parameters
+|bcasts(?)|ec.tstoolkit.timeseries.simplets.TsData|REGARIMA backcasts
+|benchmarking.original|ec.tstoolkit.timeseries.simplets.TsData|Original series used in the benchmarking
+|benchmarking.result|ec.tstoolkit.timeseries.simplets.TsData|Result of the benchmarking
+|benchmarking.target|ec.tstoolkit.timeseries.simplets.TsData|Target used in the benchmarking
+|cal|ec.tstoolkit.timeseries.simplets.TsData|Calendar effects
+|cal_f|ec.tstoolkit.timeseries.simplets.TsData|Forecasts of the calendar effects
+| decomposition.i_cmp|ec.tstoolkit.timeseries.simplets.TsData|
 | decomposition.i_cmp_e|ec.tstoolkit.timeseries.simplets.TsData|
 | decomposition.i_cmp_ef|ec.tstoolkit.timeseries.simplets.TsData|
 | decomposition.i_cmp_f|ec.tstoolkit.timeseries.simplets.TsData|
@@ -73,23 +73,23 @@ decomposition.i_cmp|ec.tstoolkit.timeseries.simplets.TsData|
 | decomposition.y_lin_ef|ec.tstoolkit.timeseries.simplets.TsData|
 | decomposition.y_lin_f|ec.tstoolkit.timeseries.simplets.TsData|
 | det|ec.tstoolkit.timeseries.simplets.TsData|
- | det_f|ec.tstoolkit.timeseries.simplets.TsData|
-|ee|ec.tstoolkit.timeseries.simplets.TsData|
-|ee_f|ec.tstoolkit.timeseries.simplets.TsData|
-|espan.end|ec.tstoolkit.timeseries.simplets.TsPeriod|
-|espan.n|java.lang.Integer|
-|espan.start|ec.tstoolkit.timeseries.simplets.TsPeriod|
-|fcasts(?)|ec.tstoolkit.timeseries.simplets.TsData|
-|fullresiduals|ec.tstoolkit.timeseries.simplets.TsData|
-|i|ec.tstoolkit.timeseries.simplets.TsData|
-|i_f|ec.tstoolkit.timeseries.simplets.TsData|
+| det_f|ec.tstoolkit.timeseries.simplets.TsData|
+|ee|ec.tstoolkit.timeseries.simplets.TsData|Easter effect
+|ee_f|ec.tstoolkit.timeseries.simplets.TsData|Forecasts of the Easter effect
+|espan.end|ec.tstoolkit.timeseries.simplets.TsPeriod|End of the estimation span
+|espan.n|java.lang.Integer|Number of observations in the estimation span
+|espan.start|ec.tstoolkit.timeseries.simplets.TsPeriod|Start of the estimation span
+|fcasts(?)|ec.tstoolkit.timeseries.simplets.TsData|Forecasts
+|fullresiduals|ec.tstoolkit.timeseries.simplets.TsData|Full residuals of the REGARIMA model
+|i|ec.tstoolkit.timeseries.simplets.TsData|Irregular component
+|i_f|ec.tstoolkit.timeseries.simplets.TsData|Forecasts of the irregular component
 |l|ec.tstoolkit.timeseries.simplets.TsData|
 |l_b|ec.tstoolkit.timeseries.simplets.TsData|
 |l_f|ec.tstoolkit.timeseries.simplets.TsData|
-|likelihood.adjustedlogvalue|java.lang.Double|
-| likelihood.aic|java.lang.Double|
-| likelihood.aicc|java.lang.Double|
-| likelihood.bic|java.lang.Double|
+|likelihood.adjustedlogvalue|java.lang.Double|Adjusted log-likelihood of the REGARIMA model
+| likelihood.aic|java.lang.Double|AIC
+| likelihood.aicc|java.lang.Double|AICC
+| likelihood.bic|java.lang.Double|BIC
 | likelihood.bicc|java.lang.Double|
 | likelihood.logvalue|java.lang.Double|
 | likelihood.neffectiveobs|java.lang.Integer|
