@@ -109,17 +109,27 @@ The parameters file has the following structure:
 ````
 The meaning of the different tags and their possible values are defined below
 
- Tag | Meaning | Value
- --- | ------- | -----
- bundle | Maximum size for a group of series (in output) | 1000 by default
- csvlayout | Layout of the csv files (series only) | list (default), htable, vtable
- csvseparator |	List separator of the csv file | (“,”) by default 
- ndecs | Number of decimals used in the output | 6 by default
- policy | refreshing policy of the processing | fixed, parameters (default), lastoutliers, outliers, stochastic, complete
- output | Output folder | Full path of the output folder; could be empty (by default, it is <workspace>/Output)
- matrix.item | Items of the matrix output | See the output dictionary for details
- tsmatrix.series | Generated series |  See the output dictionary for details
+ |Tag | Meaning | Value
+ |--- | ------- | -----
+ |bundle | Maximum size for a group of series (in output) | 1000 by default |
+ |csvlayout | Layout of the csv files (series only) | list (default), htable, vtable |
+ |csvseparator |	List separator of the csv file | (“,”) by default | 
+ |ndecs | Number of decimals used in the output | 6 by default |
+ |policy | refreshing policy of the processing | see below; _parameters_ by default|
+ |output | Output folder | Full path of the output folder; ([workspace]/Output by default)|
+ |matrix.item | Items of the matrix output | See the output dictionary for details|
+ |tsmatrix.series | Generated series |  See the output dictionary for details|
+ |paths| The paths used for relative addresses (see the "Demetra Paths" of the graphical interface) | | 
 
+The refreshing policy ( _policy_ tag) is defined by the following options
 
-
+| Policy | Full name | Short name |
+| -- | -- | -- |
+| Fixed model | __current__ | n|
+| Re-estimation of the coefficients of the regression variables | __fixedparameters__ (or __fixed__ , for legacy reason) | f |
+| + re-estimation of ARIMA coefficients | __parameters__ | p |
+| + re-estimation of last outliers | __lastoutliers__ | l |
+| + re-estimation of all outliers | __outliers__ | o |
+| + estimation of ARIMA orders| __stochastic__ | s |
+| Concurrent | __complete__ or __concurrent__ | c |
 
