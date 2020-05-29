@@ -127,9 +127,9 @@ The refreshing policy ( _policy_ tag) is defined by the following options
 
 | Policy | Full name | Short name |
 | -- | -- | -- |
-| Current[AO] | __current__ | n|
+| Current[AO]: fixed model + AO for new data | __current__ | n|
 | Fixed model | __fixed__ | f|
-| Re-estimation of the coefficients of the regression variables | __fixedparameters__ (or __fixed__ , for legacy reason) | fp |
+| Re-estimation of the coefficients of the regression variables | __fixedparameters__ | fp |
 | + re-estimation of ARIMA coefficients | __parameters__ | p |
 | + re-estimation of last outliers | __lastoutliers__ | l |
 | + re-estimation of all outliers | __outliers__ | o |
