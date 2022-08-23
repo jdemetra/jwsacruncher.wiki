@@ -19,4 +19,5 @@ This example uses the [JDemetra+ Access extension](https://github.com/nbbrd/jdem
 3. Open an Access file and drag&drop some time series into the multi processing window
 4. Save the workspace somewhere
 5. [Install the cruncher extension](#installation) (see [`demetra-access-cruncher-*-uber.jar`](https://github.com/nbbrd/jdemetra-access/releases))
-6. Run jwsacruncher on the saved workspace
+6. Run jwsacruncher on the saved workspace.  
+The "Refreshing data" step outputs a "processed" status message if the extension is properly installed. If the extension is absent or broken, a "failed" status message is displayed instead.
